@@ -1,4 +1,4 @@
-# 👋 Hello! I'm a Blockchain & AI Developer
+# 👋 Hello! I'm a AI Developer
 
 I'm a full-stack developer passionate about building secure, scalable, and intelligent applications.  
 From responsive web interfaces to smart contracts and AI-powered tools.
